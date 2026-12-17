@@ -15,10 +15,10 @@ async function bootstrap() {
   );
 
   app.enableCors({
-    Domain: 'http://localhost:5378',
+    origin: 'http://localhost:3000',
     METHODS: ['POST', 'GET', 'PUT', 'PATCH', 'DELETE'],
     Credential: true,
   });
-  await app.listen(process.env.PORT ?? 3000);
+  await app.listen(process.env.PORT ?? 4000);
 }
 await bootstrap();
